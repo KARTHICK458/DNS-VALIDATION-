@@ -1,0 +1,9 @@
+dnspython
+requests
+ipwhois
+mcp
+python-dotenv
+PyJWT
+aiohttp
+fastapi
+uvicorn
